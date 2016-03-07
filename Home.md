@@ -1,3 +1,3 @@
-Welcome to the alexa-ha wiki!
+Welcome to the Alexa-HA wiki!
 
-UNDER CONSTRUCTION!
+Alexa Home Automation Wiki is currently UNDER CONSTRUCTION. Stay tuned...
