@@ -54,7 +54,7 @@ then
 	  var String forecast_condition = Weather_Forecast0_CommonId.state.toString
 	  var String forecast_temp = Weather_Forecast_Temp_Max0.state.format("%.0f")
 	  
-	  var String message = 'The weather conditions in East Berlin are ' + conditions + ' with a temperature of ' + temp + ' degrees.  Due to a windchill of ' + wind + ' miles per hour it feels like ' + feelslike + ' degrees.  Tomorrows forcast is expected to be ' + forecast_condition + ' with a high of ' + forecast_temp + 'degrees'
+	  var String message = 'The weather conditions are ' + conditions + ' with a temperature of ' + temp + ' degrees.  Due to a windchill of ' + wind + ' miles per hour it feels like ' + feelslike + ' degrees.  Tomorrows forcast is expected to be ' + forecast_condition + ' with a high of ' + forecast_temp + 'degrees'
       sendCommand(ECHO_Answer, message)
     }
        
