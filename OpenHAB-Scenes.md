@@ -46,6 +46,12 @@ Number Scene_Lighting                           "Scene (Lighting)"              
 Number Scene_Security                           "Scene (Security)"              <colorwheel>
 ```
 
+OpenHAB .sitemap:
+```
+Selection item=Scene_House label="Scene" mappings=[0="Off", 1="Work", 2="Dinner", 3="Party", 4="Bed", 5="Away", 6="Panic", 7="Chillax", 8="Gaming", 9="Theatre", 10="Shower", 11="Wakeup", 12="TV"]
+
+```
+
 OpenHAB .rules:
 ```
 rule "Activate Scene Bed"
