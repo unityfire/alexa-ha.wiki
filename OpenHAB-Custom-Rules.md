@@ -1,3 +1,5 @@
+### OpenHAB Custom Rules to handle arbitrary voice commands
+
 .items:
 ```
 String ECHO_VoiceCMD "ECHO CMD: [%s]"
