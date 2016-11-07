@@ -56,7 +56,7 @@ then
       sendCommand(ECHO_Answer, message)
     }
        
-    //Status
+    // Status
     if (voicecmd.contains('status update')) {
     	var String Temp = Avg_Temp.state.format("%.0f")
     	var String Humidity = Avg_Humidity.state.format("%.0f")
