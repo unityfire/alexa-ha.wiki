@@ -41,8 +41,8 @@ config.mode = {
 OpenHAB .items:
 ```
 /* SCENES */
-Number Scene_General                            "Scene"                             <colorwheel>
-Number Scene_Lighting                           "Scene (Lighting)"               <colorwheel>
+Number Scene_House                              "Scene"                         <colorwheel>
+Number Scene_Lighting                           "Scene (Lighting)"              <colorwheel>
 Number Scene_Security                           "Scene (Security)"              <colorwheel>
 ```
 
@@ -50,7 +50,7 @@ OpenHAB .rules:
 ```
 rule "Activate Scene Bed"
 when
-        Item Scene_General received command 4
+        Item Scene_House received command 4
 then
         //say("Bedtime scene, goodnight")
         sendCommand(Light_GF_Bed_Lamp, ON)
