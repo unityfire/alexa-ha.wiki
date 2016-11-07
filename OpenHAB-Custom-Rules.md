@@ -15,7 +15,7 @@ then
   logInfo("Voice.Rec","VoiceCMD received from ECHO "+ voicecmd)
     if (voicecmd.contains("let's party")) { sendCommand(Scene_General, 3) }
     
-    //Telephony
+    // Telephony
     if (voicecmd.contains('call my cell phone')) { 
     	sendHttpGetRequest("http://PHONEIP/cgi-bin/api-make_call?phonenumber=123456789&account=0&password=PASSWORD")
     	sendCommand(ECHO_Answer, 'calling my cell phone')
@@ -37,7 +37,7 @@ then
     	sendCommand(ECHO_Answer, 'top of the morning to ya')
     }
        
-    //Climate
+    // Climate
     if (voicecmd.contains('set temperature')) { 
     	var String targettemp = voicecmd.replaceAll("[^0-9]", "")
     	postUpdate(HVAC_Target_Temp, targettemp)
@@ -61,9 +61,9 @@ then
     	var String Temp = Avg_Temp.state.format("%.0f")
     	var String Humidity = Avg_Humidity.state.format("%.0f")
     	var String DataCenterPeak = HVAC_DataCenter_Temp_Max.state.format("%.0f")
-    	//TODO count security violations and report
+    	// TODO count security violations and report
     	var String SecurityViolations = 'no'
-    	//TODO count infrastructure monitoring alerts
+    	// TODO count infrastructure monitoring alerts
     	//var String Infra = Infra_Alerts.state.format("%.0f")
     	var String BatteryState = transform("MAP","en.map",UPS1_Status.state.toString)
     	var String UPSLoad = UPS1_Load.state.format("%.0f")
@@ -78,7 +78,7 @@ then
 //    	sendCommand(ECHO_Answer, 'Sorry, I didnt understand your question')
 //    }
     
-    //Set the switch to tell Alexa this has been processed and is ready for speach
+    // Processed and is ready for speach
     sendCommand(ECHO_Processed, ON)
 end
 ```
