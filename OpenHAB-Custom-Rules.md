@@ -31,7 +31,7 @@ then
     
     // Misc
     if (voicecmd.contains('good evening')) { 
-    	sendCommand(ECHO_Answer, 'And a good evening to you mike')
+    	sendCommand(ECHO_Answer, 'And a good evening to you sir')
     }
     if (voicecmd.contains('good morning')) { 
     	sendCommand(ECHO_Answer, 'top of the morning to ya')
