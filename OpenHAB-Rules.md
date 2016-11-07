@@ -1,4 +1,4 @@
-### OpenHAB Rules to handle arbitrary OpenHAB Voice Commands
+### OpenHAB Rules to handle arbitrary Voice Commands
 
 .items:
 ```
