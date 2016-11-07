@@ -1,6 +1,4 @@
-Welcome to the Alexa-HA wiki!
-
-Alexa Home Automation Wiki is currently UNDER CONSTRUCTION. Stay tuned...
+Crude examples:
 
 * https://github.com/unityfire/alexa-ha/wiki/OpenHAB-Rules
 * https://github.com/unityfire/alexa-ha/wiki/OpenHAB-Scenes
