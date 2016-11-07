@@ -15,7 +15,7 @@ when
 then
   var String voicecmd = ECHO_VoiceCMD.state.toString.toLowerCase   
   logInfo("Voice.Rec","VoiceCMD received from ECHO "+ voicecmd)
-    if (voicecmd.contains("let's party")) { sendCommand(Scene_General, 3) }
+    if (voicecmd.contains("let's party")) { sendCommand(Scene_House, 3) }
     
     // Telephony
     if (voicecmd.contains('call my cell phone')) { 
