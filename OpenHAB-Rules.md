@@ -80,7 +80,7 @@ then
 //    	sendCommand(ECHO_Answer, 'Sorry, I didnt understand your question')
 //    }
     
-    // Processed and ready for speach
+    // Processed and ready for speech
     sendCommand(ECHO_Processed, ON)
 end
 ```
