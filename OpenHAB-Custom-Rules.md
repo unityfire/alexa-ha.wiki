@@ -1,6 +1,5 @@
 .items:
 ```
-/* AMAZON ECHO Virtual Switches */
 String ECHO_VoiceCMD "ECHO CMD: [%s]"
 String ECHO_Answer "ECHO Answer: [%s]"
 Switch ECHO_Processed "ECHO Proc [%s]"
@@ -30,6 +29,7 @@ then
     	sendCommand(ECHO_Answer, 'calling my work')
     }
     
+    // Misc
     if (voicecmd.contains('good evening')) { 
     	sendCommand(ECHO_Answer, 'And a good evening to you mike')
     }
